@@ -2,7 +2,7 @@
   * [[Rationale]]
   * [[Rules of thumb]] 👍 
   * [[Features]]
-  * [Presentation](Archipelago.ppt) <span class="note">[PowerPoint, 122 Kb]</span>
+  * [Slideshow](https://docs.google.com/presentation/d/e/2PACX-1vRgAk3fCruHZ9oR4fu2tEKRSi1K-ae5pC_6C147Afe5Flz703RjM2EklvLVcn7I0KUS6uteiwxPJChx/pub?start=true&loop=true&delayms=10000)
 * Use cases
   * [[Supported databases]]
   * [[Integration from 2 databases]]
