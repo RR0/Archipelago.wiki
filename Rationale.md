@@ -8,7 +8,7 @@ However they are all affected by the same paradox: while each of them aims to st
 However the problem is less about working on your data than not having access to other's. Just like if you had different glasses for each book you may want to read. [[Databases]] are our glasses, but are quite useless if they only allow us to read a single book. Even if data from databases are talking about the same thing, they don't tell the same story. Their cases, more or less numerous, their details, their sources, even their subjective evaluations are as much features that add a new perspective to the topic we study. We have to read all those books, the existing ones as much as the ones to come, to complete, compare, and enrich our viewpoints.
 
 ## Fusion destroys
-<img src="images/UFOAtHome.png" width="613" height="292" align=right alt="Ufology information today">
+[[https://github.com/RR0/Archipelago/raw/master/doc/web/archipelago/images/UFOAtHome.png|alt=Ufology information today]]
 
 One idea to solve this problem has been to unify existing databases. To build a big book that would gather data from the smaller ones. However, it seems that such a cure may be worse than the disease. Not only that the big book remains as a book, again with single glasses, and with the same autarkical and full-with-inertia vision of its topic, but also that it adds new weaknesses as well.
 
@@ -27,7 +27,7 @@ If we can't go against the very archipelago nature of the knowledge base, we hav
 ### Data about data
 A meta-base doesn't contain data. More precisely, it contains very special data, that is, data that describes data: Where are the databases that contain data about a given case? What type of data this database stores? What is the meaning of the X field? Has it the same meaning as the Y field from another database? This is the type of information that is stored in a meta-base. Each time a new database appears, its description is recorded therein.
 
-<img src="images/UFOAtHome_2.png" width="709" height="369" align=right alt="The Archipelago vision">
+[[https://github.com/RR0/Archipelago/raw/master/doc/web/archipelago/images/UFOAtHome_2.png|alt=The Archipelago vision]]
 
 Thanks to such information, a meta-base, even if it does not contain the actual data, becomes able to retrieve it; to connect through the Internet to a primary online database, invoke the search from a secondary one, aspire the pages of a third one. Indeed, data is not limited to databases in the strict sense: it is any accessible information, whose structure can be described (a database record, a Web page, a XML file, etc.).
 
