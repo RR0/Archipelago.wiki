@@ -1,6 +1,6 @@
 * Vision
   * [[Rationale]]
-  * [[Rules of thumb]]
+  * [[Rules of thumb]] 👍 
   * [[Features]]
   * [Presentation](Archipelago.ppt) <span class="note">[PowerPoint, 122 Kb]</span>
 * Use cases
