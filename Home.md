@@ -18,4 +18,4 @@
     * [RR0](http://)
     * [Base OVNI France](http://)
   * Screenshots
-    * [[Meta model and its mapping to a datasource]]
+    * [[Meta model and its mapping to a datasource]](https://github.com/RR0/Archipelago/raw/master/doc/web/archipelago/images/screen1.jpg)
