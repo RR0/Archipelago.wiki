@@ -1,9 +1,9 @@
-[[images/Deploy-2.png|alt=Server architecture]]
+[[https://github.com/RR0/Archipelago/raw/master/doc/web/archipelago/images/Deploy-2.png|alt=Server architecture]]
 
 To ensure the largest audience, Archipelago is designed as a web application. As such, its canonical deployment is to run into a  web application server, which can be accessed by several web clients from any platform (PC, Mac, PDAs, etc.).
 
 
-[[images/Deploy-4.png|alt=Integration architecture]]
+[[https://github.com/RR0/Archipelago/raw/master/doc/web/archipelago/images/Deploy-4.png|alt=Integration architecture]]
 
 An existing database can integrate with an Archipelago server in 2 ways:
 
