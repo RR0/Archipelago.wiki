@@ -1,4 +1,4 @@
-Generally speaking, a database is a set of structured data. Such a structure allow to apply processes on it, the most common of which being the search of some data given some structured criteria.
+Generally speaking, a database is a set of structured data (at least in the ufological world, as the first ufo "NoSQL" database has yet to be built at this time). Such a structure allow to apply processes on it, the most common of which being the search of some data given some structured criteria.
 
 Concretely, software databases can adopt a lot of different structures and use a lot of different technologies. These can range from flat files to relational database (like MySQL), including Excel files or structured web pages.
 
