@@ -1,4 +1,4 @@
-<img src="images/Archi-1.png" alt="Server architecture" width="891" height="337" align=right>
+[[https://github.com/RR0/Archipelago/raw/master/doc/web/archipelago/images/Archi-1.png|alt=Server architecture]]
 
 Like classical databases, Archipelago is a server. Like the better of them, it is more than that, allowing to apply processes on the data it provides. Like a few of them, it offers a vision of the data as objects, representing the user ufological concepts independently of technical constraints. Like none of them, it doesn't store data actually but rather  virtually, and just focuses on allowing access to them.
 
@@ -8,7 +8,7 @@ As a result, each Archipelago server is composed of 2 main blocks :
 * the data and processing **model** set up by the user. Actually a server can host several models, which can be used and even shared by users.
 
 ## Integration
-<img src="images/Archi-2.png" alt="Integration architecture" width="827" height="413" align="right">
+[[https://github.com/RR0/Archipelago/raw/master/doc/web/archipelago/images/Archi-2.png|alt=Server architecture]]
 
 An existing database can integrate with an Archipelago server in 2 ways:
 
