@@ -1,4 +1,4 @@
-_Published under the title "UFO Archipelago" in _Inforespace_ #112, June 2006, pp. 41-42 (translated with the help of <a href="http://www.terrygroff.com">Terry Groff</a>, DFW MUFON)_
+_Originally published in french under the title "UFO Archipelago" in _Inforespace_ #112, June 2006, pp. 41-42 (translated in english with the help of <a href="http://www.terrygroff.com">Terry Groff</a>, DFW MUFON)_
 
 **Over the past several years there have been many ufological [databases](Database) developed. Since their mutual incompatibilities has prevented data exchange, their proliferation has created a kind of archipelago where the lack of navigable paths has prevented the communication required for the research and knowledge access in general. The unification of data islands into larger ones seems to only increase the problem, while having no effect on proliferation. The question is: should proliferation be stopped or leveraged?**
 
