@@ -4,7 +4,7 @@ This sample show how data from 2 online databases can be integrated into a singl
 This scenario is about the automatic building of a meta-model from the structure of data found in available databases.
 
 1. Define the UUDF schema for each database 
-  1. base 1 :
+   1. base 1 :
 ```xml
 <schema>
   <class name="Sighting">
