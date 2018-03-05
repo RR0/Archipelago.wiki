@@ -5,19 +5,19 @@ This scenario is about the automatic building of a meta-model from the structure
 
 1. Define the UUDF schema for each database 
   1. base 1 :
-```html
-&lt;schema&gt;<br>
-&nbsp;&nbsp;&lt;class name=&quot;Sighting&quot;&gt;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;field name=&quot;year&quot;/&gt;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;webpage url=&quot;http://rr0.org/{fieldValue}.html&quot;/&gt;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/field&gt;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;field name=&quot;month&quot;&gt;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;in-field name=&quot;year&quot; &gt;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/in-field&gt;<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;/field&gt;<br>
-&nbsp;&nbsp;&lt;/class&gt;<br>
-&nbsp;&nbsp;&lt;sighting&gt;<br>
-&lt;/schema&gt;
+```xml
+<schema>
+  <class name="Sighting">
+     <field name="year"/>
+       <webpage url="http://rr0.org/{fieldValue}.html"/>
+     </field>
+     <field name="month">
+       <in-field name="year" >
+       </in-field>
+     </field>
+  </class>
+  <sighting>
+</schema>
 ```
 2. Define the UUDF mapping from each database to the meta-model.
 
