@@ -15,7 +15,7 @@
 * [[Deployment]]
 * Implementation examples
   * Adapters
-    * [RR0](http://)
-    * [Base OVNI France](http://)
+    * [RR0](https://github.com/RR0/Archipelago/blob/master/impl/src/org/rr0/database/archipelago/RR0DatabaseAdapter.java)
+    * [Base OVNI France](https://github.com/RR0/Archipelago/blob/master/impl/src/org/rr0/database/archipelago/OVNIFranceDatabaseAdapter.java)
   * Screenshots
     * [Meta model and its mapping to a datasource](https://github.com/RR0/Archipelago/raw/master/doc/web/archipelago/images/screen1.jpg)
