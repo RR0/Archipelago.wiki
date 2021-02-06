@@ -1,4 +1,4 @@
-_Cet article fut initialement publié sous le titre "UFO Archipelago" dans Inforespace #112, Juin 2006, pp. 41-42._
+_Cet article fut initialement publié sous le titre "UFO Archipelago" dans Inforespace #112, Juin 2006, pp. 41-42. See [english version](Rationale)_
 
 **Depuis de nombreuses années, un grand nombre de [bases de données](Databases) ufologiques a été développé. Leurs incompatibilités mutuelles empêchant tout échange de données, leur prolifération a constitué un archipel où l’absence de voies navigables empêche toute communication nécessaire à la recherche et l’accès à la connaissance en général. Le remplacement de ces îlots de données par des îlots plus grands, issus de fusions, ne fait qu’accroître le problème, sans stopper la prolifération. Mais la question est là : faut-il la stopper ou en tirer parti ?**
 
