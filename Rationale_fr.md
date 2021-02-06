@@ -37,7 +37,7 @@ Mais une meta-base resterait d’un intérêt limité si elle n’était guère 
 ### Un meta-modèle
 Effectivement, une telle vision "totale", même si elle devient possible, n’est pas exploitable telle quelle. De fait, appliquer des traitements implique un modèle de données commun. Or ce modèle, nous le savons, n’existe pas. Il est propre aux bases qui stockent les données, et nous savons qu’on ne peut imposer un modèle universel, tant chacun en a sa propre vue.
 
-Mais, une vue, n’est-ce pas après tout que ce que nous cherchons à fournir ? Comme un calque appliqué sur les données totales, où se dessineraient les liens qui relient des concepts communs ? Ce modèle de données virtuel est concevable. Potentiellement différent pour chacun, n’existant qu’au niveau meta, c’est un meta-modèle.
+Mais, une vue, n’est-ce pas après tout que ce que nous cherchons à fournir ? Comme un calque appliqué sur les données totales, où se dessineraient les liens qui relient des concepts communs ? Ce modèle de données virtuel est concevable. Potentiellement différent pour chacun, n’existant qu’au niveau meta, c’est un [meta-modèle](http://rr0.sourceforge.net/JavaDoc/org/rr0/im/business/doc-files/index.html).
 
 ### Des traitements indépendants
 Un tel meta-modèle est indépendant des modèles des bases. En conséquence, tous les traitements qui s’y appliquent, s’ils exploitent diverses données hétérogènes au travers du méta-modèle, en restent eux aussi indépendants. C’est là une séparation cruciale : le modèle de travail et ses traitements ne sont plus condamnés à mourir avec la base à laquelle ils s’appliquaient. On peut commencer à capitaliser dessus.
