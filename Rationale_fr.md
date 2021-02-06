@@ -22,6 +22,8 @@ Même en considérant que le but d’une telle base soit de ne stocker qu’une 
 Si on ne peut aller contre la nature d’archipel de la base des connaissances, il faut l’exploiter. Au lieu d’imposer un grand livre fusionné, laissons les données là où elles sont, au format qui leur convient, et regardons-les avec de grandes, grandes meta-lunettes.
 
 ### Des données sur les données
+[[https://github.com/RR0/Archipelago/raw/master/doc/web/archipelago/images/UFOAtHome_2.png|alt=The Archipelago vision]]
+
 Une meta-base ne contient pas de données. Ou plutôt, des données bien particulières, des données qui décrivent les données : Où se trouvent les bases qui décrivent tel cas ? Quel type de données stocke telle base? Que signifie son champ X ? A-t-il la même signification que le champ Y de telle autre base ? C’est là le type d’informations stockées dans une meta-base. Chaque fois qu’une nouvelle base apparaît, sa description y est enregistrée.
 
 ### La vision de Archipelago
