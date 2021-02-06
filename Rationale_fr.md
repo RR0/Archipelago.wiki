@@ -1,8 +1,8 @@
 _Beau, J.: Inforespace n° 112, juin 2006, pp. 41-42._
 
-**Depuis de nombreuses années, un grand nombre de bases de données ufologiques a été développé. Leurs incompatibilités mutuelles empêchant tout échange de données, leur prolifération a constitué un archipel où l’absence de voies navigables empêche toute communication nécessaire à la recherche et l’accès à la connaissance en général. Le remplacement de ces îlots de données par des îlots plus grands, issus de fusions, ne fait qu’accroître le problème, sans stopper la prolifération. Mais la question est là : faut-il la stopper ou en tirer parti ?**
+**Depuis de nombreuses années, un grand nombre de [bases de données](Databases) ufologiques a été développé. Leurs incompatibilités mutuelles empêchant tout échange de données, leur prolifération a constitué un archipel où l’absence de voies navigables empêche toute communication nécessaire à la recherche et l’accès à la connaissance en général. Le remplacement de ces îlots de données par des îlots plus grands, issus de fusions, ne fait qu’accroître le problème, sans stopper la prolifération. Mais la question est là : faut-il la stopper ou en tirer parti ?**
 
-En ufologie comme ailleurs, le but d’une base de donnée est de structurer l’information pour lui appliquer des traitements automatisés. Retrouver un cas en un clin d’œil, les lieux d’observation pour une date donnée, dégager des tendances sur une période déterminée, ne sont que des exemples d’une multitude d’opérations proposées par les bases ufologiques d'aujourd’hui.
+En ufologie comme ailleurs, le but d’une [base de données](Databases) est de structurer l’information pour lui appliquer des traitements automatisés. Retrouver un cas en un clin d’œil, les lieux d’observation pour une date donnée, dégager des tendances sur une période déterminée, ne sont que des exemples d’une multitude d’opérations proposées par les bases ufologiques d'aujourd’hui.
 
 ## A chaque île sa vision du monde
 
